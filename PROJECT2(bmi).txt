@@ -1,0 +1,18 @@
+BMI CALCULATION 
+
+function calculation(){
+    let heightcm=prompt("Enter your height in cm: ");
+    let weight=prompt("Eneter yur weight :");
+    // bmi formula = weight/height*m^2
+    let height=heightcm /100; //to chenge cm into meter 
+    let bmi=weight/(height*height);
+    console.log("your BMI :"+bmi);
+    
+}
+calculation();
+
+OUTPUT
+
+Enter your height in cm: 180
+Eneter yur weight :67
+your BMI :20.679012345679013
